@@ -1,4 +1,4 @@
-[![MasterHead](https://gamemag.ru/images/cache/News/News181784/de34da40f9-1_1390x600.jpg)](https://alychkamak.io)
+[![MasterHead](https://img3.akspic.ru/crops/6/8/8/7/3/137886/137886-videoigra-kosmos-illustracia-3840x2160.jpg)](https://alychkamak.io)
 
 <h1 align="center">Hi 👋, I'm Albina</h1>
 <img align = 'right' alt = 'coding' width = '400' src = 'https://99px.ru/sstorage/86/2017/07/image_860307170548181418864.gif'>
